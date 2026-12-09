@@ -26,7 +26,7 @@
     "@aws-sdk/client-dynamodb": "3.1175.0",
     "@aws-sdk/client-ssm": "3.1175.0",
     "@aws-sdk/lib-dynamodb": "3.1175.0",
-    "@langchain/core": "1.4.2",
+    "@langchain/core": "1.5.1",
     "@langchain/langgraph": "1.7.5",
     "@langchain/langgraph-checkpoint": "1.2.3",
     "@modelcontextprotocol/sdk": "1.32.2",
